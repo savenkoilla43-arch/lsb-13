@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Анімація кубів</title>
+
+    <style>
+        body {
+            height: 300px;
+            position: relative;
+        }
+
+        /* Куб */
+        .cube {
+            width: 50px;
+            height: 50px;
+            position: absolute;
+            animation: move 3s linear infinite alternate;
+        }
+
+        /* Кольори + затримка */
+        .green {
+            background: green;
+            animation-delay: 0s;
+        }
+
+        .red {
+            background: red;
+            animation-delay: 0.2s;
+        }
+
+        .blue {
+            background: blue;
+            animation-delay: 0.4s;
+        }
+
+        /* Рух від кута до кута */
+        @keyframes move {
+            0% {
+                top: 0;
+                left: 0;
+            }
+
+            100% {
+                top: 200px;
+                left: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cube green"></div>
+    <div class="cube red"></div>
+    <div class="cube blue"></div>
+
+</body>
+
+</html>
